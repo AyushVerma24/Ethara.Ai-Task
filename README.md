@@ -167,12 +167,6 @@ The application is deployed and fully functional:
 
 ---
 
-## 📸 Screenshots
-
-> _Add screenshots of your Dashboard, Task Board, and Login page here._
-
----
-
 ## 🤝 Contributing
 
 This project was built as an assignment submission. Feel free to fork and explore!
